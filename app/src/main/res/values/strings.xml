@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScamShield</string>
+    <string name="brand_tagline">Stay One Step Ahead of Scams.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_urls">URLs</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_awareness">Awareness</string>
+    <string name="nav_about">About</string>
+    <string name="engine_badge_local">Rule-Based Engine · Local</string>
+    <string name="privacy_notice_short">Analyzed locally on your device. No messages or URLs are stored permanently or visited.</string>
+    <string name="cd_hero_banner">ScamShield digital security shield banner</string>
+    <string name="cd_awareness_banner">Cybersecurity awareness illustration</string>
+    <string name="cd_app_logo">ScamShield logo</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_clear_input">Clear input</string>
+    <string name="cd_paste_clipboard">Paste from clipboard</string>
+    <string name="cd_copy_result">Copy summary</string>
+    <string name="cd_open_awareness">Open Scam Awareness</string>
+    <string name="cd_open_about">Open About ScamShield</string>
+</resources>

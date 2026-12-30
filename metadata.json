@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "On-device scam message and phishing URL analyzer with explainable risk scoring, dynamic session dashboard, and cybersecurity awareness guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
